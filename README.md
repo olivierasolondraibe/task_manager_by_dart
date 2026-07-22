@@ -375,7 +375,7 @@ Ce projet est sous licence **MIT**. Voir le fichier [LICENSE](LICENSE) pour plus
 
 **Olivier Asolondraibe**
 - GitHub: [@olivierasolondraibe](https://github.com/olivierasolondraibe)
-- Email: [email@example.com]
+- Email: [olivirasolondraibe@gmail.com]
 
 ---
 
@@ -407,5 +407,3 @@ Si vous avez des questions ou besoin d'aide :
 ---
 
 **Dernière mise à jour** : 22 juillet 2026
-
-*Faites un ⭐ si ce projet vous a été utile !*
